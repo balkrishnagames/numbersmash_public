@@ -17,6 +17,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.5rem;align-items:center}
 .hero h1{font-size:clamp(2.6rem,7vw,4.8rem);letter-spacing:-.04em;line-height:.98}
 .hero p{font-size:1.18rem;color:#dfe5ff;max-width:32rem;margin:1.2rem 0 1.6rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:.9rem;padding:.9rem 1.2rem;margin:.6rem 0}.faq summary{cursor:pointer;font-weight:700}.faq p{margin:.6rem 0 0;color:var(--muted)}
+a.soon{text-decoration:none}
 .soon{display:inline-block;font-weight:700;background:var(--sun);color:var(--ink);padding:.7rem 1.2rem;border-radius:.9rem;box-shadow:0 5px 0 #c99a1b}
 .hero img.icon{width:5.2rem;height:5.2rem;border-radius:22.5%;margin-bottom:1.3rem;box-shadow:0 .4rem 0 rgba(8,16,90,.35)}
 .shots{display:flex;gap:1rem;align-items:flex-start;justify-content:center}

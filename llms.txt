@@ -1,0 +1,15 @@
+# Number Smash
+
+> Number Smash is a free puzzle game for Android. Fire the cannon, match the numbers and knock down towers across 600 levels in 12 worlds.
+
+Number Smash is made by Balkrishna Enterprise. It is free to play, works offline, shows ads, has no in-app purchases and needs no account. Android 6.0 and later.
+
+## Pages
+- [Home](https://balkrishnagames.github.io/numbersmash_public/): what the game is, features and answers to common questions
+- [Privacy policy](https://balkrishnagames.github.io/numbersmash_public/privacy-policy.html): what data the game and its ad partners use
+- [Support](https://balkrishnagames.github.io/numbersmash_public/support.html): help and contact
+- [Terms](https://balkrishnagames.github.io/numbersmash_public/terms.html)
+- [Data deletion](https://balkrishnagames.github.io/numbersmash_public/data-deletion.html)
+
+## More from the same developer
+- [Balkrishna Enterprise: all games and apps](https://balkrishnagames.github.io/)
